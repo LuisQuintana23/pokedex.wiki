@@ -25,6 +25,8 @@ Menú principal: Es la impresión en pantalla cada que inicie el programa para q
 
 Atrapar pokémon: Función que sirve para que el usuario pueda interactuar con los pokémones que se encuentren en la base de datos pudiendo atraparlos; con tan solo introduciendo el nombre de el pokémon elegido puede obtenerlo, el programa verificará que el pokémon no haya sido atrapado con anterioridad, de ser así se imprimirá en pantalla una alerta de que ya lo había atrapado con anterioridad; En caso de el pokémon que sea nuevo, se tomaran todos sus datos del pokémon elegido e inicializandolo en el nivel 1, imprimiendo en pantalla que pudo capturarlo.
 
+Limpiar pantalla: Mediante esta función, se verificará que sistema operativo tiene el usuario, acorde al sistema operativo se limpiará la pantalla para una mayor legibilidad.
+
 Estadísticas:
 
 Duelo:
