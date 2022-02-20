@@ -1,7 +1,7 @@
 # Descripción de las clases
 
 
-Clase Pokémon: Clase principal que se llama a sí misma, contando con todos sus atributos como lo es el nombre, tipo, hp, ataque, defensa, nivel y xp; contando con sus métodos locales.
+Clase Pokémon: Clase principal que se llama a sí misma contando con todos sus atributos como lo es el nombre, tipo, hp, ataque, defensa, nivel y xp; llevando acabo con sus métodos locales.
 
 Clase Excepciones: Clase iniciada en caso de que el usuario introduzca valores no admitidos que generen errores.
 ***
