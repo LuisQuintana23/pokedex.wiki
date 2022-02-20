@@ -19,7 +19,7 @@ Pelar: Una vez definido el oponente aleatorio, se imprimirá su nombre en pantal
 
 Modificar stats: Una vez realizada una batalla, esta función abrirá el archivo Json y realizará cambios acorde al resultado final de dicha batalla, si el usuario ha podido vencer al oponente, sumara 30 de experiencia al pokémon, si por el contrario el usuario pierde la batalla, tan solo sumará 10 de experiencia; Una vez el usuario haya tenido varias batallas y logre conseguir 60 de experiencia con cualquier pokémon, este subirá de nivel, mejorando sus estadísticas que son la vida, su defensa y su ataque; se guardará el Json y se cerrará automáticamente. 
 
-Guardar pokémon: 
+Guardar pokémon: Una vez el pokémon sea atrapado, se guardarán todas sus estadísticas en el archivo Json.
 
 Menú principal: Es la impresión en pantalla cada que inicie el programa para que el usuario pueda acceder a la opción que deseé.
 
