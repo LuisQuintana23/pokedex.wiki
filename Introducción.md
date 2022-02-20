@@ -1,1 +1,0 @@
-Durante la realización de este proyecto se busco la interpretación de una "Pokédex" la cual es básicamente una Wiki o enciclopedia que contiene toda la información completa de cada pokémon, mediante este programa se implementaron funciones capaces de simular  el uso de la pokédex, así como atrapar pokémones y hacer duelo entre ellos.
