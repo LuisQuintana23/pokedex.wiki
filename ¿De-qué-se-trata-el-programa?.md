@@ -1,1 +1,1 @@
-.
+El programa trata básicamente de una interacción directa con el usuario, permitiendole realizar acciones multiples con todos los pokemones que son posibles para así jugar con las funciones creadas que le permitirán poder visualizar hastas 167 pokémones que puede capturar, crear duelos entre ellos y obtener el historial de estadísticas. 
