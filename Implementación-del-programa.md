@@ -1,4 +1,4 @@
-# Descripción de las clases:
+# Descripción de las clases
 
 
 Clase Pokémon: Clase principal que se llama a sí misma, contando con todos sus atributos como lo es el nombre, tipo, hp, ataque, defensa, nivel y xp; contando con sus métodos locales.
@@ -8,7 +8,7 @@ Clase Excepciones: Clase iniciada en caso de que el usuario introduzca valores n
 
 
 
-# Descripción de sus funciones:
+# Descripción de sus funciones
 
 
 Almacenar oponentes: Sirve para almacenar a todos los nombres de los oponentes contenidos en un json a una lista, para así elegir uno aleatorio llamando sus características de dicho oponente.
@@ -40,7 +40,7 @@ Cargar Json todos:
 
 
 ***
-# Descripción de las bibliotecas de Python utilizadas:
+# Descripción de las bibliotecas de Python utilizadas
 
 
 Pandas: Biblioteca derivada de Numpy que sirve para la obtención, manipulación y análisis de datos.
