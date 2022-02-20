@@ -27,6 +27,8 @@ Atrapar pokémon: Función que sirve para que el usuario pueda interactuar con l
 
 Limpiar pantalla: Mediante esta función, se verificará que sistema operativo tiene el usuario, acorde al sistema operativo se limpiará la pantalla para una mayor legibilidad.
 
+Pausar: Sirve para que el programa sea detenido y el usuario pueda leer los datos con su debido tiempo, introduciendo la tecla "Enter" podrá continuar.
+
 Estadísticas:
 
 Duelo:
