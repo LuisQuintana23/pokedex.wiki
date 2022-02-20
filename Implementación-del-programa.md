@@ -36,13 +36,13 @@ Verificar carpeta: Sirve para verificar que la carpeta data exista (carpeta que 
 
 Cargar pokedex: Una vez se haya verificado que la carpeta existe, intentará leer la base de datos que contiene a todos los pokémones con los que se puede interactuar, en caso de que la base de datos no haya sido localizada de manera correcta, se descargará directamente del repositorio.
 
-Guardar Json: Sirve para la creación y modificación de todos los pokémones que se guardarán o ya hayan sido guardados en el archivo Json, almacenándose de una manera legible.
+Guardar Json: Sirve para la creación y modificación de todos los pokémones que se atrapan o ya hayan sido atrapados en el archivo Json, almacenándose de una manera legible junto a todas sus características.
 
-Cargar Json: 
+Cargar Json: Lee los datos del archivo Json guardándolos en una variable como diccionario para su debido uso posterior.
 
-Guardar Json todos:
+Guardar Json todos: Genera un nuevo archivo Json que contiene a todos los pokémones de la base de datos, almacenándolos de forma ordenada. 
 
-Cargar Json todos:
+Cargar Json todos: Lee el archivo Json generado con todos los pokémones para su uso posterior.
 
 
 
