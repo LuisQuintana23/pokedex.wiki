@@ -11,7 +11,9 @@ Clase Excepciones: Clase iniciada en caso de que el usuario introduzca valores n
 # Descripción de sus funciones
 
 
-Almacenar oponentes: Sirve para almacenar a todos los nombres de los oponentes contenidos en un json a una lista, para así elegir uno aleatorio llamando sus características de dicho oponente.
+Almacenar oponentes: Sirve para almacenar a todos los nombres de los oponentes contenidos en un json a una lista para así elegir uno de manera aleatoria llamando sus características de dicho oponente.
+
+Barra Vida: Sirve para que durante los duelos, el usuario pueda visualizar la vida de cada pokémon en pantalla que se actualiza por cada ataque realizado.
 
 Pelar: Una vez definido el oponente aleatorio, se imprimirá su nombre en pantalla, esperando a que el usuario decida hacer alguno de los tres ataques, cualquiera de los ataques que haya sido seleccionado, se realizará un daño aleatorio, 
 
