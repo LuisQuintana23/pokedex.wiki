@@ -7,7 +7,6 @@ Clase Excepciones: Clase iniciada en caso de que el usuario introduzca valores n
 ***
 
 
-
 # Descripción de sus funciones
 
 
@@ -31,15 +30,15 @@ Pausar: Sirve para que el programa sea detenido y el usuario pueda leer los dato
 
 Estadísticas:
 
-Duelo:
+Duelo: Una vez sea elegido el duelo entre pokémones, se imprimirán en pantalla todos los ya capturados, el usuario podrá regresar al menú principal o iniciar la batalla, de ser iniciado el duelo, 
 
-Verificar carpeta:
+Verificar carpeta: Sirve para verificar que la carpeta data exista (carpeta que contiene la base de datos completa de todos los pokémones, así como los archivos Json, en caso de que no exista, la crea.
 
-Cargar pokedex:
+Cargar pokedex: Una vez se haya verificado que la carpeta existe, intentará leer la base de datos que contiene a todos los pokémones con los que se puede interactuar, en caso de que la base de datos no haya sido localizada de manera correcta, se descargará directamente del repositorio.
 
-Guardar Json:
+Guardar Json: Sirve para la creación y modificación de todos los pokémones que se guardarán o ya hayan sido guardados en el archivo Json, almacenándose de una manera legible.
 
-Cargar Json:
+Cargar Json: 
 
 Guardar Json todos:
 
