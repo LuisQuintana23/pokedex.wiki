@@ -6,4 +6,4 @@ Con esta opción el usuario accederá a la base de datos que contiene a todos lo
 
 2.- Atrapar pokémones 
 
-Con esta opción el usuario podrá 
+Con esta opción el usuario podrá interactuar con los pokémones existentes en la base de datos, pudiendo atraparlos y coleccionarlos.
