@@ -1,2 +1,1 @@
-# Welcome to the pokedex wiki!
-# Introducción
+Welcome to the pokedex wiki!
