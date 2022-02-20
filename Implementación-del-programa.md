@@ -13,7 +13,7 @@ Clase Excepciones: Clase iniciada en caso de que el usuario introduzca valores n
 
 Almacenar oponentes: Sirve para almacenar a todos los nombres de los oponentes contenidos en un json a una lista, para así elegir uno aleatorio llamando sus características de dicho oponente.
 
-Pelar:
+Pelar: Una vez definido el oponente aleatorio, se imprimirá su nombre en pantalla, esperando a que el usuario decida hacer alguno de los tres ataques, cualquiera de los ataques que haya sido seleccionado, se realizará un daño aleatorio, 
 
 Modificar stats:
 
@@ -57,6 +57,6 @@ Random: Contiene funciones que están relacionadas para obtener valores aleatori
 
 Numpy: Biblioteca que da soporte a la creación de vectores y matrices.
 
-Time: Contiene funciones relacionadas a la medicion y manejo de tiempo para una mayor legibilidad.
+Time: Contiene funciones relacionadas a la medición y manejo de tiempo para una mayor legibilidad.
 
-Matplotlib: Permite la generacion de graficos a partir de datos obtenidos en listas.
+Matplotlib: Permite la generación de gráficos a partir de datos obtenidos en listas.
