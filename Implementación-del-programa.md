@@ -37,20 +37,20 @@ Cargar Json todos:
 
 * Descripción de las bibliotecas de Python que hayan utilizado:
 
-Pandas:
+Pandas: Biblioteca derivada de Numpy que sirve para la obtención, manipulación y análisis de datos.
 
-Json:
+Json: Biblioteca basada en texto estándar para una representación de datos estructurados.
 
-Os:
+Os: Permite acceder a funcionalidades que son dependientes del sistema operativo.
 
-Ssl:
+Ssl: Sirve para la verificación de certificados de URL.
 
-Io:
+Io: Permite abrir y cerrar archivos.
 
-Random:
+Random: Contiene funciones que están relacionadas para obtener valores aleatorios.
 
-Numpy:
+Numpy: Biblioteca que da soporte a la creación de vectores y matrices.
 
-Time:
+Time: Contiene funciones relacionadas a la medicion y manejo de tiempo para una mayor legibilidad.
 
-Matplotlib: 
+Matplotlib: Permite la generacion de graficos a partir de datos obtenidos en listas.
