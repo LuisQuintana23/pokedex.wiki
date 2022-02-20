@@ -6,12 +6,12 @@ Con esta opción el usuario accederá a la base de datos que contiene a todos lo
 
 2.- Atrapar pokémones: 
 
-Con esta opción el usuario podrá interactuar con los pokémones existentes en la base de datos; con solo ingresar el nombre del pokémon podrá atraparlos.
+Con esta opción el usuario podrá interactuar con los pokémones existentes en la base de datos; con solo ingresar el nombre del pokémon podrá atraparlos para posteriormente utilizarlos.
 
 3.- Interactuar con pokémones atrapados:
 
-Con esta opción, el usuario podrá ver los pokémones que ha podido atrapar, así como también visualizar el historial de sus estadísticas.
+Con esta opción, el usuario podrá ver los pokémones que ha podido atrapar, así como también visualizar el historial de sus estadísticas en sus batallas.
 
 4.- Duelo de pokemones:
 
-Con esta opción, el usuario podrá utilizar los pokémones que ha atrapado para así generar duelos entre ellos, aumentando el nivel de cada pokémon.
+Con esta opción, el usuario podrá utilizar los pokémones que ha atrapado para así generar duelos entre ellos, aumentando el nivel de cada pokémon tras ganar la batalla.
