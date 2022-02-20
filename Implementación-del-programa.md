@@ -17,9 +17,11 @@ Barra Vida: Sirve para que durante los duelos, el usuario pueda visualizar la vi
 
 Pelar: Una vez definido el oponente aleatorio, se imprimirá su nombre en pantalla, esperando a que el usuario decida hacer alguno de los tres ataques posibles (Fuerte, Medio y bajo), cada ataque cuenta con su debido riesgo en batalla, si se desea utilizar un ataque fuerte, la suerte es quien decidirá que tanto daño hará al oponente, pudiendo realizar un ataque que quite bastante vida al oponente o por el contrario, haber realizado un ataque bastante débil quitando muy poca vida al oponente; con el ataque medio, existirá riesgo al igual que el ataque fuerte, pero este será menos, y por último, el ataque débil, es el que menos riesgo tiene al estar en batalla, pero también el que menos daño realice. 
 
-Modificar stats:
+Modificar stats: Una vez realizada una batalla, esta función abrirá el archivo Json y realizará cambios acorde al resultado final de dicha batalla, si el usuario ha podido vencer al oponente, sumara 30 de experiencia al pokémon, si por el contrario el usuario pierde la batalla, tan solo sumará 10 de experiencia; Una vez el usuario haya tenido varias batallas y logre conseguir 60 de experiencia con cualquier pokémon, este subirá de nivel, mejorando sus estadísticas que son la vida, su defensa y su ataque; se guardará el Json y se cerrará automáticamente. 
 
-Guardar pokémon:
+Guardar pokémon: 
+
+Menú principal: Es la impresión en pantalla cada que inicie el programa para que el usuario pueda acceder a la opción que deseé.
 
 Atrapar pokémon:
 
