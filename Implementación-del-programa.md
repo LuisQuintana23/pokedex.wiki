@@ -28,8 +28,6 @@ Limpiar pantalla: Mediante esta función, se verificará que sistema operativo t
 
 Pausar: Sirve para que el programa sea detenido y el usuario pueda leer los datos con su debido tiempo, introduciendo la tecla "Enter" podrá continuar.
 
-Estadísticas:
-
 Duelo: Una vez sea elegido el duelo entre pokémones, se imprimirán en pantalla todos los ya capturados, el usuario podrá regresar al menú principal o iniciar la batalla, de ser iniciado el duelo, 
 
 Verificar carpeta: Sirve para verificar que la carpeta data exista (carpeta que contiene la base de datos completa de todos los pokémones, así como los archivos Json, en caso de que no exista, la crea.
@@ -44,7 +42,7 @@ Guardar Json todos: Genera un nuevo archivo Json que contiene a todos los pokém
 
 Cargar Json todos: Lee el archivo Json generado con todos los pokémones para su uso posterior.
 
-
+Guardar historial: Crea un nuevo archivo Json en el cual se guardarán las características numéricas de cada pokémon que tras cada batalla se actualizará automáticamente.
 
 ***
 # Descripción de las bibliotecas de Python utilizadas
