@@ -16,9 +16,13 @@
 
 * Pelar: Una vez definido el oponente aleatorio, se imprimirá su nombre en pantalla, esperando a que el usuario decida hacer alguno de los tres ataques posibles (Fuerte, Medio y bajo), cada ataque cuenta con su debido riesgo en batalla, si se desea utilizar un ataque fuerte, la suerte es quien decidirá que tanto daño hará al oponente, pudiendo realizar un ataque que quite bastante vida al oponente o por el contrario, haber realizado un ataque bastante débil quitando muy poca vida al oponente; con el ataque medio, existirá riesgo al igual que el ataque fuerte, pero este será menos, y por último, el ataque débil, es el que menos riesgo tiene al estar en batalla, pero también el que menos daño realice. 
 
+* Guardar historial: Crea un nuevo archivo Json en el cual se guardarán las características numéricas de cada pokémon que tras cada batalla se actualizará automáticamente.
+
 * Modificar stats: Una vez realizada una batalla, esta función abrirá el archivo Json y realizará cambios acorde al resultado final de dicha batalla, si el usuario ha podido vencer al oponente, sumara 30 de experiencia al pokémon, si por el contrario el usuario pierde la batalla, tan solo sumará 10 de experiencia; Una vez el usuario haya tenido varias batallas y logre conseguir 60 de experiencia con cualquier pokémon, este subirá de nivel, mejorando sus estadísticas que son la vida, su defensa y su ataque; se guardará el Json y se cerrará automáticamente. 
 
 * Guardar pokémon: Una vez el pokémon sea atrapado, se guardarán todas sus estadísticas en el archivo Json.
+
+* Imprimir gráfica: Acorde a las estadísticas obtenidas en el Json, se muestra en pantalla la gráfica de la información deseada.
 
 * Menú principal: Es la impresión en pantalla cada que inicie el programa para que el usuario pueda acceder a la opción que deseé.
 
@@ -27,6 +31,10 @@
 * Limpiar pantalla: Mediante esta función, se verificará que sistema operativo tiene el usuario, acorde al sistema operativo se limpiará la pantalla para una mayor legibilidad.
 
 * Pausar: Sirve para que el programa sea detenido y el usuario pueda leer los datos con su debido tiempo, introduciendo la tecla "Enter" podrá continuar.
+
+* Estadísticas: Pide al usuario que ingrese el nombre de del pokémon, y una vez seleccionado este, se abre un archivo Json que cuenta con el historial de todas las batallas en las que ha participado el pokémon.
+
+* Mostrar pokémones: Obtiene del archivo Json todos los pokémones junto a sus características, las itera de manera ordenada para que cuando el usuario ingrese a la opción 1 del menú, pueda visualizar a los pokémones con loas cuales puede interactuar.
 
 * Duelo: Una vez sea elegido el duelo entre pokémones, se imprimirán en pantalla todos los ya capturados, el usuario podrá regresar al menú principal o iniciar la batalla, de ser iniciado el duelo, 
 
@@ -40,13 +48,11 @@
 
 * Guardar Json todos: Genera un nuevo archivo Json que contiene a todos los pokémones de la base de datos, almacenándolos de forma ordenada. 
 
-* Cargar Json todos: Lee el archivo Json generado con todos los pokémones para su uso posterior.
+* Cargar Json todos: Lee el archivo Json generado con todos los pokémones para su uso posterior. 
 
-* Guardar historial: Crea un nuevo archivo Json en el cual se guardarán las características numéricas de cada pokémon que tras cada batalla se actualizará automáticamente.
+* Crear historial: Crea un nuevo archivo Json ordenado en el cual se guarda toda la información del diccionario que se usará posteriormente.
 
-* Imprimir gráfica: Acorde a las estadísticas obtenidas en el Json, se muestra en pantalla la gráfica de la información deseada. 
-
-* Estadísticas: Pide al usuario que ingrese el nombre de del pokémon, y una vez seleccionado este, se abre un archivo Json que cuenta con el historial de todas las batallas en las que ha participado el pokémon.
+* Cargar historial: Abre el Json que contiene todo el historial y lo lee.
 
 ***
 # Descripción de las bibliotecas de Python utilizadas
