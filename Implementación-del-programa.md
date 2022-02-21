@@ -14,7 +14,7 @@
 
 * Barra vida: Sirve para que durante los duelos, el usuario pueda visualizar la vida de cada pokémon en pantalla que se actualiza por cada ataque realizado.
 
-* Pelar: Una vez definido el oponente aleatorio, se imprimirá su nombre en pantalla, esperando a que el usuario decida hacer alguno de los tres ataques posibles (Fuerte, Medio y bajo), cada ataque cuenta con su debido riesgo en batalla, si se desea utilizar un ataque fuerte, la suerte es quien decidirá que tanto daño hará al oponente, pudiendo realizar un ataque que quite bastante vida al oponente o por el contrario, haber realizado un ataque bastante débil quitando muy poca vida al oponente; con el ataque medio, existirá riesgo al igual que el ataque fuerte, pero este será menos, y por último, el ataque débil, es el que menos riesgo tiene al estar en batalla, pero también el que menos daño realice. 
+* Pelear: Una vez definido el oponente aleatorio, se imprimirá su nombre en pantalla, esperando a que el usuario decida hacer alguno de los tres ataques posibles (Fuerte, Medio y bajo), cada ataque cuenta con su debido riesgo en batalla, si se desea utilizar un ataque fuerte, la suerte es quien decidirá que tanto daño hará al oponente, pudiendo realizar un ataque que quite bastante vida al oponente o por el contrario, haber realizado un ataque bastante débil quitando muy poca vida al oponente; con el ataque medio, existirá riesgo al igual que el ataque fuerte, pero este será menos, y por último, el ataque débil, es el que menos riesgo tiene al estar en batalla, pero también el que menos daño realice. 
 
 * Guardar historial: Crea un nuevo archivo Json en el cual se guardarán las características numéricas de cada pokémon que tras cada batalla se actualizará automáticamente.
 
